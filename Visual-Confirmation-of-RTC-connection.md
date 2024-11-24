@@ -1,4 +1,4 @@
-- Miyoo Mini v4 with(left) and without(right) RTC -
+Miyoo Mini v4 with(left) and without(right) RTC -
 -
 
 Close-up of RTC MB
@@ -8,7 +8,7 @@ Close-up of RTC MB
 ![482AE72A-08CD-43F7-BC91-75F2C58C6211](https://github.com/user-attachments/assets/13d62fef-ee6e-4030-b371-ef2867b97946)
 
 
-- Miyoo Mini Plus with(left) and without(right) RTC -
+Miyoo Mini Plus with(left) and without(right) RTC -
 -
 
 ![09C2EAD9-C504-4657-AD7E-74816D56B6F8](https://github.com/user-attachments/assets/3feae8a3-d240-48af-aff4-8e3d4aac67c8)
