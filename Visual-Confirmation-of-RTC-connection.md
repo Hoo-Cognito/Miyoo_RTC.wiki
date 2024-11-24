@@ -1,10 +1,10 @@
 Welcome to the Miyoo_RTC wiki!
 
 - Miyoo Mini v4 with(left) and without(right) RTC
+
 Close-up of RTC MB
 ![37A7FE31-49E7-47FB-AD67-4185A18A2198](https://github.com/user-attachments/assets/a9d055a4-993f-4c05-b713-7825f91d72e2)
 ![E996E0A6-41A6-4666-B932-1D53F259042F](https://github.com/user-attachments/assets/3ef7f403-7bf6-48b6-bc00-4cc27615e6f8)
-
 ![482AE72A-08CD-43F7-BC91-75F2C58C6211](https://github.com/user-attachments/assets/13d62fef-ee6e-4030-b371-ef2867b97946)
 
 - Miyoo Mini Plus with(left) and without(right) RTC
