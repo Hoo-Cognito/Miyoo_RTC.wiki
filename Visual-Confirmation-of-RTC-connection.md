@@ -3,9 +3,9 @@ Miyoo Mini v4 with(left) and without(right) RTC -
 
 Close-up of RTC MB
 
-![37A7FE31-49E7-47FB-AD67-4185A18A2198](https://github.com/user-attachments/assets/a9d055a4-993f-4c05-b713-7825f91d72e2)
-![E996E0A6-41A6-4666-B932-1D53F259042F](https://github.com/user-attachments/assets/3ef7f403-7bf6-48b6-bc00-4cc27615e6f8)
-![482AE72A-08CD-43F7-BC91-75F2C58C6211](https://github.com/user-attachments/assets/13d62fef-ee6e-4030-b371-ef2867b97946)
+![{2FCB3EE0-1E17-4CEC-A326-5E113D83166A}](https://github.com/user-attachments/assets/52321dc6-4d0d-48a6-b39e-ffcff8a0f327)
+![{D56FC24E-E1AA-4DBD-90A6-4F5B1940346D}](https://github.com/user-attachments/assets/d2732589-2724-4fc7-9b7d-d6d27efd60cf)
+![{F51082DC-B7B2-4738-8B0A-8A7A99BEC614}](https://github.com/user-attachments/assets/7cac5489-54af-4ff0-ade9-fdee3ae78955)
 
 
 Miyoo Mini Plus with(left) and without(right) RTC -
