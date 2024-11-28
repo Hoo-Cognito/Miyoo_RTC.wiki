@@ -1,4 +1,4 @@
-Miyoo Mini v4 with(left) and without(right) RTC -
+Miyoo Mini v4 with RTC(left) and without RTC(right) -
 -
 
 Close-up of RTC MB with shell on
@@ -10,7 +10,7 @@ Without Shell
 ![{F51082DC-B7B2-4738-8B0A-8A7A99BEC614}](https://github.com/user-attachments/assets/7cac5489-54af-4ff0-ade9-fdee3ae78955)
 
 
-Miyoo Mini Plus with(left) and without(right) RTC -
+Miyoo Mini Plus with RTC(left) and without RTC(right) -
 -
 
 ![09C2EAD9-C504-4657-AD7E-74816D56B6F8](https://github.com/user-attachments/assets/3feae8a3-d240-48af-aff4-8e3d4aac67c8)
